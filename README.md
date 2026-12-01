@@ -20,7 +20,8 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 
 #### 👷 Check out what I'm currently working on
 
-- [jhult/inko-tantivy](https://github.com/jhult/inko-tantivy) - Tantivy FFI bindings for full-text search in Inko. (3 days ago)
+- [neocanable/garlic](https://github.com/neocanable/garlic) - The world&#39;s fastest apk (android)/java open source decompiler (1 day ago)
+- [jhult/inko-tantivy](https://github.com/jhult/inko-tantivy) - Tantivy FFI bindings for full-text search in Inko. (4 days ago)
 - [jhult/inko-emailparser](https://github.com/jhult/inko-emailparser) - A comprehensive email parsing library for Inko, implementing RFC 5322 (Internet Message Format) and RFC 2045 (MIME). (1 week ago)
 - [jhult/cap-releases](https://github.com/jhult/cap-releases) - Unofficial daily source builds of Capable Cap desktop &#43; CLI (2 weeks ago)
 - [jhult/inko-syntax-guide](https://github.com/jhult/inko-syntax-guide) - A comprehensive guide to Inko 0.19.1 syntax and patterns, learned from building Inko projects. This guide focuses on commonly used patterns, gotchas, and best practices. (2 weeks ago)
@@ -29,23 +30,24 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 - [jhult/ladybird-builds](https://github.com/jhult/ladybird-builds) - Unofficial automated macOS arm64 builds of the Ladybird browser (AppKit GUI), packaged as DMG releases (2 months ago)
 - [tontinton/makiconf](https://github.com/tontinton/makiconf) - My maki conf (2 months ago)
 - [tontinton/maki](https://github.com/tontinton/maki) - An efficient AI coding agent extendable by neovim-like Lua plugins (2 months ago)
-- [neocanable/garlic](https://github.com/neocanable/garlic) - The world&#39;s fastest apk (android)/java open source decompiler (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jdx/mise](https://github.com/jdx/mise) ([v2026.11.15](https://github.com/jdx/mise/releases/tag/v2026.11.15), 1 day ago) - dev tools, env vars, task runner
-- [jdx/pklr](https://github.com/jdx/pklr) ([v6.1.0](https://github.com/jdx/pklr/releases/tag/v6.1.0), 1 day ago) - Pure Rust pkl configuration language parser and evaluator
-- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.596.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.596.0), 2 days ago) - aqua&#39;s Standard Registry
-- [tontinton/maki](https://github.com/tontinton/maki) ([v0.7.4](https://github.com/tontinton/maki/releases/tag/v0.7.4), 3 days ago) - An efficient AI coding agent extendable by neovim-like Lua plugins
-- [objective-see/LuLu](https://github.com/objective-see/LuLu) ([v4.6.0](https://github.com/objective-see/LuLu/releases/tag/v4.6.0), 3 days ago) - LuLu is the free open-source macOS firewall
-- [aaif-goose/goose](https://github.com/aaif-goose/goose) ([v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1), 4 days ago) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
-- [gyscos/zstd-rs](https://github.com/gyscos/zstd-rs) ([v0.14.5](https://github.com/gyscos/zstd-rs/releases/tag/v0.14.5), 6 days ago) - A rust binding for the zstd compression library.
-- [jdx/hk](https://github.com/jdx/hk) ([v2.14.0](https://github.com/jdx/hk/releases/tag/v2.14.0), 1 week ago) - git hooks and project lints
+- [jdx/mise](https://github.com/jdx/mise) ([v2026.12.0](https://github.com/jdx/mise/releases/tag/v2026.12.0), today) - dev tools, env vars, task runner
+- [jdx/hk](https://github.com/jdx/hk) ([v2.15.0](https://github.com/jdx/hk/releases/tag/v2.15.0), 1 day ago) - git hooks and project lints
+- [jdx/pklr](https://github.com/jdx/pklr) ([v6.1.0](https://github.com/jdx/pklr/releases/tag/v6.1.0), 2 days ago) - Pure Rust pkl configuration language parser and evaluator
+- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.596.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.596.0), 3 days ago) - aqua&#39;s Standard Registry
+- [tontinton/maki](https://github.com/tontinton/maki) ([v0.7.4](https://github.com/tontinton/maki/releases/tag/v0.7.4), 4 days ago) - An efficient AI coding agent extendable by neovim-like Lua plugins
+- [objective-see/LuLu](https://github.com/objective-see/LuLu) ([v4.6.0](https://github.com/objective-see/LuLu/releases/tag/v4.6.0), 4 days ago) - LuLu is the free open-source macOS firewall
+- [aaif-goose/goose](https://github.com/aaif-goose/goose) ([v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1), 5 days ago) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
+- [gyscos/zstd-rs](https://github.com/gyscos/zstd-rs) ([v0.14.5](https://github.com/gyscos/zstd-rs/releases/tag/v0.14.5), 1 week ago) - A rust binding for the zstd compression library.
 - [gastownhall/beads](https://github.com/gastownhall/beads) ([v1.4.0-rc.4](https://github.com/gastownhall/beads/releases/tag/v1.4.0-rc.4), 1 week ago) - Beads - A memory upgrade for your coding agent
-- [atuinsh/atuin](https://github.com/atuinsh/atuin) ([v18.25.1](https://github.com/atuinsh/atuin/releases/tag/v18.25.1), 1 week ago) - ✨ Making your shell magical
+- [atuinsh/atuin](https://github.com/atuinsh/atuin) ([v18.25.1](https://github.com/atuinsh/atuin/releases/tag/v18.25.1), 1 week ago) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
 
 #### 🔨 My recent Pull Requests
 
+- [bugfix: prevent cyclic exception node tree and stack overflow](https://github.com/neocanable/garlic/pull/126) on [neocanable/garlic](https://github.com/neocanable/garlic) (1 day ago)
+- [bugfix: add scripts/host.sh, make release.sh executable](https://github.com/neocanable/garlic/pull/125) on [neocanable/garlic](https://github.com/neocanable/garlic) (1 day ago)
 - [Add MIT license](https://github.com/zipadoodlez/a_swaybar/pull/1) on [zipadoodlez/a_swaybar](https://github.com/zipadoodlez/a_swaybar) (3 weeks ago)
 - [Add MIT license](https://github.com/zipadoodlez/maki-session-status/pull/1) on [zipadoodlez/maki-session-status](https://github.com/zipadoodlez/maki-session-status) (3 weeks ago)
 - [Add MIT license](https://github.com/Srinivasa000/Smart-Email-Classifier-System/pull/1) on [Srinivasa000/Smart-Email-Classifier-System](https://github.com/Srinivasa000/Smart-Email-Classifier-System) (1 month ago)
@@ -54,21 +56,19 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 - [Add MIT license](https://github.com/tontinton/makiconf/pull/1) on [tontinton/makiconf](https://github.com/tontinton/makiconf) (2 months ago)
 - [Add MIT license](https://github.com/Asaf51/maki-review/pull/2) on [Asaf51/maki-review](https://github.com/Asaf51/maki-review) (2 months ago)
 - [Add MIT license](https://github.com/g4bwy/maki-plugins/pull/1) on [g4bwy/maki-plugins](https://github.com/g4bwy/maki-plugins) (2 months ago)
-- [feat: add --worktree flag to run maki in an isolated git worktree](https://github.com/tontinton/maki/pull/1018) on [tontinton/maki](https://github.com/tontinton/maki) (2 months ago)
-- [Fix flaky tests and a macOS APFS test fallout](https://github.com/tontinton/maki/pull/1015) on [tontinton/maki](https://github.com/tontinton/maki) (2 months ago)
 
 #### ⭐ Recent Stars
 
-- [ananthb/cutout](https://github.com/ananthb/cutout) - Transparent email alias proxy built on Cloudflare Workers (1 day ago)
-- [Zabaca/peat](https://github.com/Zabaca/peat) - Peat: a fork of Neon&#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks. (1 day ago)
-- [redhat-et/ripwire](https://github.com/redhat-et/ripwire) - The ripgrep of AI context: a zero-dependency C&#43;&#43;23 CLI &#43; MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss published. Paddle out with a map. (2 days ago)
-- [cuzzo/clear](https://github.com/cuzzo/clear) - A Memory Safe Language with a Declarative Concurrency Model (5 days ago)
+- [OpenStrap/edge](https://github.com/OpenStrap/edge) - App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more. (1 day ago)
+- [ryanbr/noop](https://github.com/ryanbr/noop) - Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription. (1 day ago)
+- [ananthb/cutout](https://github.com/ananthb/cutout) - Transparent email alias proxy built on Cloudflare Workers (2 days ago)
+- [Zabaca/peat](https://github.com/Zabaca/peat) - Peat: a fork of Neon&#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks. (2 days ago)
+- [redhat-et/ripwire](https://github.com/redhat-et/ripwire) - The ripgrep of AI context: a zero-dependency C&#43;&#43;23 CLI &#43; MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss published. Paddle out with a map. (3 days ago)
+- [cuzzo/clear](https://github.com/cuzzo/clear) - A Memory Safe Language with a Declarative Concurrency Model (6 days ago)
 - [jdx/jouet](https://github.com/jdx/jouet) - [experimental] A toolkit CLI for coding agents. (1 week ago)
 - [jdx/mr-boxington](https://github.com/jdx/mr-boxington) -  (1 week ago)
 - [jdx/mr-boxington-action](https://github.com/jdx/mr-boxington-action) - Set up mr boxington with GitHub Actions cache or an mbx cache server (1 week ago)
 - [jdx/tak](https://github.com/jdx/tak) - Experimental: benchmark CLIs and track performance over time. Do not use. (1 week ago)
-- [jdx/jactionlint](https://github.com/jdx/jactionlint) - :octocat: Static checker for GitHub Actions workflow files (1 week ago)
-- [jdx/demand](https://github.com/jdx/demand) - prompt library for rust (1 week ago)
 
 #### 📫 How to reach me
 
