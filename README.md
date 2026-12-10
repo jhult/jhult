@@ -20,7 +20,7 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 
 #### 👷 Check out what I'm currently working on
 
-- [amebalabs/TRex](https://github.com/amebalabs/TRex) - Copy any text on your screen, stop retyping. (6 days ago)
+- [amebalabs/TRex](https://github.com/amebalabs/TRex) - Copy any text on your screen, stop retyping. (1 week ago)
 - [neocanable/garlic](https://github.com/neocanable/garlic) - The world&#39;s fastest apk (android)/java open source decompiler (1 week ago)
 - [jhult/inko-tantivy](https://github.com/jhult/inko-tantivy) - Tantivy FFI bindings for full-text search in Inko. (1 week ago)
 - [jhult/inko-emailparser](https://github.com/jhult/inko-emailparser) - A comprehensive email parsing library for Inko, implementing RFC 5322 (Internet Message Format) and RFC 2045 (MIME). (2 weeks ago)
@@ -33,22 +33,22 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 
 #### 🔭 Latest releases I've contributed to
 
-- [atuinsh/atuin](https://github.com/atuinsh/atuin) ([v18.27.0](https://github.com/atuinsh/atuin/releases/tag/v18.27.0), today) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
-- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.599.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.599.0), today) - aqua&#39;s Standard Registry
-- [jdx/hk](https://github.com/jdx/hk) ([v2.16.0](https://github.com/jdx/hk/releases/tag/v2.16.0), 2 days ago) - git hooks and project lints
-- [jdx/mise](https://github.com/jdx/mise) ([v2026.12.5](https://github.com/jdx/mise/releases/tag/v2026.12.5), 2 days ago) - dev tools, env vars, task runner
-- [jdx/pklr](https://github.com/jdx/pklr) ([v7.0.0](https://github.com/jdx/pklr/releases/tag/v7.0.0), 4 days ago) - Pure Rust pkl configuration language parser and evaluator
-- [aaif-goose/goose](https://github.com/aaif-goose/goose) ([v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0), 5 days ago) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
-- [amebalabs/TRex](https://github.com/amebalabs/TRex) ([v2.0.1-beta.6](https://github.com/amebalabs/TRex/releases/tag/v2.0.1-beta.6), 6 days ago) - Copy any text on your screen, stop retyping.
+- [jsdom/jsdom](https://github.com/jsdom/jsdom) ([v31.1.0](https://github.com/jsdom/jsdom/releases/tag/v31.1.0), today) - A JavaScript implementation of various web standards, for use with Node.js
+- [jdx/mise](https://github.com/jdx/mise) ([v2026.12.6](https://github.com/jdx/mise/releases/tag/v2026.12.6), 1 day ago) - dev tools, env vars, task runner
+- [atuinsh/atuin](https://github.com/atuinsh/atuin) ([v18.27.0](https://github.com/atuinsh/atuin/releases/tag/v18.27.0), 1 day ago) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
+- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.599.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.599.0), 1 day ago) - aqua&#39;s Standard Registry
+- [jdx/hk](https://github.com/jdx/hk) ([v2.16.0](https://github.com/jdx/hk/releases/tag/v2.16.0), 3 days ago) - git hooks and project lints
+- [jdx/pklr](https://github.com/jdx/pklr) ([v7.0.0](https://github.com/jdx/pklr/releases/tag/v7.0.0), 5 days ago) - Pure Rust pkl configuration language parser and evaluator
+- [aaif-goose/goose](https://github.com/aaif-goose/goose) ([v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0), 6 days ago) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
+- [amebalabs/TRex](https://github.com/amebalabs/TRex) ([v2.0.1-beta.6](https://github.com/amebalabs/TRex/releases/tag/v2.0.1-beta.6), 1 week ago) - Copy any text on your screen, stop retyping.
 - [tontinton/maki](https://github.com/tontinton/maki) ([v0.7.4](https://github.com/tontinton/maki/releases/tag/v0.7.4), 1 week ago) - An efficient AI coding agent extendable by neovim-like Lua plugins
 - [objective-see/LuLu](https://github.com/objective-see/LuLu) ([v4.6.0](https://github.com/objective-see/LuLu/releases/tag/v4.6.0), 1 week ago) - LuLu is the free open-source macOS firewall
-- [gyscos/zstd-rs](https://github.com/gyscos/zstd-rs) ([v0.14.5](https://github.com/gyscos/zstd-rs/releases/tag/v0.14.5), 2 weeks ago) - A rust binding for the zstd compression library.
 
 #### 🔨 My recent Pull Requests
 
-- [fix(ocr): let LLM OCR own the capture and show the active engine](https://github.com/amebalabs/TRex/pull/123) on [amebalabs/TRex](https://github.com/amebalabs/TRex) (6 days ago)
-- [fix(ocr): compile the Vision model at launch instead of on the first capture (#115)](https://github.com/amebalabs/TRex/pull/122) on [amebalabs/TRex](https://github.com/amebalabs/TRex) (6 days ago)
-- [fix(ocr): cut capture latency on first captures and multi-display setups (#115)](https://github.com/amebalabs/TRex/pull/121) on [amebalabs/TRex](https://github.com/amebalabs/TRex) (6 days ago)
+- [fix(ocr): let LLM OCR own the capture and show the active engine](https://github.com/amebalabs/TRex/pull/123) on [amebalabs/TRex](https://github.com/amebalabs/TRex) (1 week ago)
+- [fix(ocr): compile the Vision model at launch instead of on the first capture (#115)](https://github.com/amebalabs/TRex/pull/122) on [amebalabs/TRex](https://github.com/amebalabs/TRex) (1 week ago)
+- [fix(ocr): cut capture latency on first captures and multi-display setups (#115)](https://github.com/amebalabs/TRex/pull/121) on [amebalabs/TRex](https://github.com/amebalabs/TRex) (1 week ago)
 - [bugfix: prevent cyclic exception node tree and stack overflow](https://github.com/neocanable/garlic/pull/126) on [neocanable/garlic](https://github.com/neocanable/garlic) (1 week ago)
 - [bugfix: add scripts/host.sh, make release.sh executable](https://github.com/neocanable/garlic/pull/125) on [neocanable/garlic](https://github.com/neocanable/garlic) (1 week ago)
 - [Add MIT license](https://github.com/zipadoodlez/a_swaybar/pull/1) on [zipadoodlez/a_swaybar](https://github.com/zipadoodlez/a_swaybar) (1 month ago)
@@ -59,16 +59,16 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 
 #### ⭐ Recent Stars
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have. (2 days ago)
-- [anthonyclarka2/sothspell](https://github.com/anthonyclarka2/sothspell) - An LLM-guided and narrated walkthrough of your codebase (2 days ago)
-- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output. (3 days ago)
-- [element-hq/element-call](https://github.com/element-hq/element-call) - Group calls powered by Matrix (4 days ago)
-- [tanarchytan/whoop-rs](https://github.com/tanarchytan/whoop-rs) - From-scratch Rust WHOOP BLE client (4.0 &#43; 5.0/MG): pure sans-IO codec &#43; generic BLE core &#43; client, reusable across desktop, Android, iOS. (4 days ago)
-- [tosterkamp/random-redirect](https://github.com/tosterkamp/random-redirect) - Page that redirects to a random page that offers the service you are looking for (5 days ago)
-- [stacksjs/very-happy-dom](https://github.com/stacksjs/very-happy-dom) - A very performant virtual DOM implementation. (5 days ago)
-- [elematic/zena](https://github.com/elematic/zena) - A new programming language for WebAssembly GC (6 days ago)
-- [amterp/rad](https://github.com/amterp/rad) - Modern CLI scripts made easy. (6 days ago)
-- [parterburn/even-more-gestures](https://github.com/parterburn/even-more-gestures) - The missing tab in macOS Trackpad settings. Twist to switch tabs, pinch to close them, swipe for sidebars. Preset for 60&#43; Mac apps. Free and open source. (6 days ago)
+- [skiptools/skip](https://github.com/skiptools/skip) - Skip enables the creation of native SwiftUI apps for iOS and Android (today)
+- [MorpheApp/MicroG-RE](https://github.com/MorpheApp/MicroG-RE) - GmsCore fork for Morphe patched apps (today)
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have. (3 days ago)
+- [anthonyclarka2/sothspell](https://github.com/anthonyclarka2/sothspell) - An LLM-guided and narrated walkthrough of your codebase (3 days ago)
+- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output. (4 days ago)
+- [element-hq/element-call](https://github.com/element-hq/element-call) - Group calls powered by Matrix (5 days ago)
+- [tanarchytan/whoop-rs](https://github.com/tanarchytan/whoop-rs) - From-scratch Rust WHOOP BLE client (4.0 &#43; 5.0/MG): pure sans-IO codec &#43; generic BLE core &#43; client, reusable across desktop, Android, iOS. (5 days ago)
+- [tosterkamp/random-redirect](https://github.com/tosterkamp/random-redirect) - Page that redirects to a random page that offers the service you are looking for (6 days ago)
+- [stacksjs/very-happy-dom](https://github.com/stacksjs/very-happy-dom) - A very performant virtual DOM implementation. (6 days ago)
+- [elematic/zena](https://github.com/elematic/zena) - A new programming language for WebAssembly GC (1 week ago)
 
 #### 📫 How to reach me
 
