@@ -22,10 +22,10 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 
 - [amebalabs/TRex](https://github.com/amebalabs/TRex) - Copy any text on your screen, stop retyping. (1 week ago)
 - [neocanable/garlic](https://github.com/neocanable/garlic) - The world&#39;s fastest apk (android)/java open source decompiler (1 week ago)
-- [jhult/inko-tantivy](https://github.com/jhult/inko-tantivy) - Tantivy FFI bindings for full-text search in Inko. (1 week ago)
-- [jhult/inko-emailparser](https://github.com/jhult/inko-emailparser) - A comprehensive email parsing library for Inko, implementing RFC 5322 (Internet Message Format) and RFC 2045 (MIME). (2 weeks ago)
+- [jhult/inko-tantivy](https://github.com/jhult/inko-tantivy) - Tantivy FFI bindings for full-text search in Inko. (2 weeks ago)
+- [jhult/inko-emailparser](https://github.com/jhult/inko-emailparser) - A comprehensive email parsing library for Inko, implementing RFC 5322 (Internet Message Format) and RFC 2045 (MIME). (3 weeks ago)
 - [jhult/cap-releases](https://github.com/jhult/cap-releases) - Unofficial daily source builds of Capable Cap desktop &#43; CLI (3 weeks ago)
-- [jhult/inko-syntax-guide](https://github.com/jhult/inko-syntax-guide) - A comprehensive guide to Inko 0.19.1 syntax and patterns, learned from building Inko projects. This guide focuses on commonly used patterns, gotchas, and best practices. (3 weeks ago)
+- [jhult/inko-syntax-guide](https://github.com/jhult/inko-syntax-guide) - A comprehensive guide to Inko 0.19.1 syntax and patterns, learned from building Inko projects. This guide focuses on commonly used patterns, gotchas, and best practices. (4 weeks ago)
 - [akash-k-yadav/email-intelligence-system](https://github.com/akash-k-yadav/email-intelligence-system) - Machine learning based email classification system using IMAP, XGBoost and Random Forest (2 months ago)
 - [jhult/recalldory](https://github.com/jhult/recalldory) - A learning memory system for AI coding assistants, written in Inko. (2 months ago)
 - [jhult/ladybird-builds](https://github.com/jhult/ladybird-builds) - Unofficial automated macOS arm64 builds of the Ladybird browser (AppKit GUI), packaged as DMG releases (2 months ago)
@@ -33,16 +33,16 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 
 #### 🔭 Latest releases I've contributed to
 
-- [jsdom/jsdom](https://github.com/jsdom/jsdom) ([v31.1.0](https://github.com/jsdom/jsdom/releases/tag/v31.1.0), today) - A JavaScript implementation of various web standards, for use with Node.js
-- [jdx/mise](https://github.com/jdx/mise) ([v2026.12.6](https://github.com/jdx/mise/releases/tag/v2026.12.6), 1 day ago) - dev tools, env vars, task runner
-- [atuinsh/atuin](https://github.com/atuinsh/atuin) ([v18.27.0](https://github.com/atuinsh/atuin/releases/tag/v18.27.0), 1 day ago) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
-- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.599.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.599.0), 1 day ago) - aqua&#39;s Standard Registry
-- [jdx/hk](https://github.com/jdx/hk) ([v2.16.0](https://github.com/jdx/hk/releases/tag/v2.16.0), 3 days ago) - git hooks and project lints
-- [jdx/pklr](https://github.com/jdx/pklr) ([v7.0.0](https://github.com/jdx/pklr/releases/tag/v7.0.0), 5 days ago) - Pure Rust pkl configuration language parser and evaluator
-- [aaif-goose/goose](https://github.com/aaif-goose/goose) ([v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0), 6 days ago) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
+- [jsdom/jsdom](https://github.com/jsdom/jsdom) ([v31.2.0](https://github.com/jsdom/jsdom/releases/tag/v31.2.0), today) - A JavaScript implementation of various web standards, for use with Node.js
+- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.601.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.601.0), today) - aqua&#39;s Standard Registry
+- [gastownhall/beads](https://github.com/gastownhall/beads) ([v1.4.0](https://github.com/gastownhall/beads/releases/tag/v1.4.0), 1 day ago) - Beads - A memory upgrade for your coding agent
+- [aaif-goose/goose](https://github.com/aaif-goose/goose) ([v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0), 1 day ago) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
+- [jdx/mise](https://github.com/jdx/mise) ([v2026.12.6](https://github.com/jdx/mise/releases/tag/v2026.12.6), 2 days ago) - dev tools, env vars, task runner
+- [jdx/hk](https://github.com/jdx/hk) ([v2.16.0](https://github.com/jdx/hk/releases/tag/v2.16.0), 4 days ago) - git hooks and project lints
+- [jdx/pklr](https://github.com/jdx/pklr) ([v7.0.0](https://github.com/jdx/pklr/releases/tag/v7.0.0), 6 days ago) - Pure Rust pkl configuration language parser and evaluator
 - [amebalabs/TRex](https://github.com/amebalabs/TRex) ([v2.0.1-beta.6](https://github.com/amebalabs/TRex/releases/tag/v2.0.1-beta.6), 1 week ago) - Copy any text on your screen, stop retyping.
-- [tontinton/maki](https://github.com/tontinton/maki) ([v0.7.4](https://github.com/tontinton/maki/releases/tag/v0.7.4), 1 week ago) - An efficient AI coding agent extendable by neovim-like Lua plugins
-- [objective-see/LuLu](https://github.com/objective-see/LuLu) ([v4.6.0](https://github.com/objective-see/LuLu/releases/tag/v4.6.0), 1 week ago) - LuLu is the free open-source macOS firewall
+- [tontinton/maki](https://github.com/tontinton/maki) ([v0.7.4](https://github.com/tontinton/maki/releases/tag/v0.7.4), 2 weeks ago) - An efficient AI coding agent extendable by neovim-like Lua plugins
+- [objective-see/LuLu](https://github.com/objective-see/LuLu) ([v4.6.0](https://github.com/objective-see/LuLu/releases/tag/v4.6.0), 2 weeks ago) - LuLu is the free open-source macOS firewall
 
 #### 🔨 My recent Pull Requests
 
@@ -59,15 +59,15 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 
 #### ⭐ Recent Stars
 
-- [skiptools/skip](https://github.com/skiptools/skip) - Skip enables the creation of native SwiftUI apps for iOS and Android (today)
-- [MorpheApp/MicroG-RE](https://github.com/MorpheApp/MicroG-RE) - GmsCore fork for Morphe patched apps (today)
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have. (3 days ago)
-- [anthonyclarka2/sothspell](https://github.com/anthonyclarka2/sothspell) - An LLM-guided and narrated walkthrough of your codebase (3 days ago)
-- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output. (4 days ago)
-- [element-hq/element-call](https://github.com/element-hq/element-call) - Group calls powered by Matrix (5 days ago)
-- [tanarchytan/whoop-rs](https://github.com/tanarchytan/whoop-rs) - From-scratch Rust WHOOP BLE client (4.0 &#43; 5.0/MG): pure sans-IO codec &#43; generic BLE core &#43; client, reusable across desktop, Android, iOS. (5 days ago)
-- [tosterkamp/random-redirect](https://github.com/tosterkamp/random-redirect) - Page that redirects to a random page that offers the service you are looking for (6 days ago)
-- [stacksjs/very-happy-dom](https://github.com/stacksjs/very-happy-dom) - A very performant virtual DOM implementation. (6 days ago)
+- [skiptools/skip](https://github.com/skiptools/skip) - Skip enables the creation of native SwiftUI apps for iOS and Android (1 day ago)
+- [MorpheApp/MicroG-RE](https://github.com/MorpheApp/MicroG-RE) - GmsCore fork for Morphe patched apps (1 day ago)
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have. (4 days ago)
+- [anthonyclarka2/sothspell](https://github.com/anthonyclarka2/sothspell) - An LLM-guided and narrated walkthrough of your codebase (4 days ago)
+- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output. (5 days ago)
+- [element-hq/element-call](https://github.com/element-hq/element-call) - Group calls powered by Matrix (6 days ago)
+- [tanarchytan/whoop-rs](https://github.com/tanarchytan/whoop-rs) - From-scratch Rust WHOOP BLE client (4.0 &#43; 5.0/MG): pure sans-IO codec &#43; generic BLE core &#43; client, reusable across desktop, Android, iOS. (6 days ago)
+- [tosterkamp/random-redirect](https://github.com/tosterkamp/random-redirect) - Page that redirects to a random page that offers the service you are looking for (1 week ago)
+- [stacksjs/very-happy-dom](https://github.com/stacksjs/very-happy-dom) - A very performant virtual DOM implementation. (1 week ago)
 - [elematic/zena](https://github.com/elematic/zena) - A new programming language for WebAssembly GC (1 week ago)
 
 #### 📫 How to reach me
