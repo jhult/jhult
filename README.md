@@ -20,55 +20,55 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 
 #### 👷 Check out what I'm currently working on
 
+- [jhult/cap-releases](https://github.com/jhult/cap-releases) - Unofficial daily source builds of Capable Cap desktop &#43; CLI (1 day ago)
 - [Wybxc/mdbook-pagecrypt](https://github.com/Wybxc/mdbook-pagecrypt) - Encrypt your mdbook-built site with password protection. (1 week ago)
 - [tokenshore/grite](https://github.com/tokenshore/grite) - The issue tracker that lives in your repo. Built for AI agents, works for humans. (1 week ago)
-- [miaskiewicz/turbo-dom](https://github.com/miaskiewicz/turbo-dom) - faster &#43; more accurate DOM library with native parser written in Rust (WASM fallback) (1 week ago)
 - [amebalabs/TRex](https://github.com/amebalabs/TRex) - Copy any text on your screen, stop retyping. (1 week ago)
+- [miaskiewicz/turbo-dom](https://github.com/miaskiewicz/turbo-dom) - faster &#43; more accurate DOM library with native parser written in Rust (WASM fallback) (1 week ago)
 - [neocanable/garlic](https://github.com/neocanable/garlic) - The world&#39;s fastest apk (android)/java open source decompiler (3 weeks ago)
 - [jhult/inko-tantivy](https://github.com/jhult/inko-tantivy) - Tantivy FFI bindings for full-text search in Inko. (3 weeks ago)
 - [jhult/inko-emailparser](https://github.com/jhult/inko-emailparser) - A comprehensive email parsing library for Inko, implementing RFC 5322 (Internet Message Format) and RFC 2045 (MIME). (1 month ago)
-- [jhult/cap-releases](https://github.com/jhult/cap-releases) - Unofficial daily source builds of Capable Cap desktop &#43; CLI (1 month ago)
 - [jhult/inko-syntax-guide](https://github.com/jhult/inko-syntax-guide) - A comprehensive guide to Inko 0.19.1 syntax and patterns, learned from building Inko projects. This guide focuses on commonly used patterns, gotchas, and best practices. (1 month ago)
 - [akash-k-yadav/email-intelligence-system](https://github.com/akash-k-yadav/email-intelligence-system) - Machine learning based email classification system using IMAP, XGBoost and Random Forest (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.610.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.610.0), today) - aqua&#39;s Standard Registry
-- [gyscos/zstd-rs](https://github.com/gyscos/zstd-rs) ([v0.14.6](https://github.com/gyscos/zstd-rs/releases/tag/v0.14.6), 1 day ago) - A rust binding for the zstd compression library.
-- [jdx/pklr](https://github.com/jdx/pklr) ([v7.1.0](https://github.com/jdx/pklr/releases/tag/v7.1.0), 1 day ago) - Pure Rust pkl configuration language parser and evaluator
-- [tontinton/maki](https://github.com/tontinton/maki) ([v0.8.2](https://github.com/tontinton/maki/releases/tag/v0.8.2), 1 day ago) - An efficient AI coding agent extendable by neovim-like Lua plugins
-- [jdx/mise](https://github.com/jdx/mise) ([v2026.12.15](https://github.com/jdx/mise/releases/tag/v2026.12.15), 2 days ago) - dev tools, env vars, task runner
-- [gastownhall/beads](https://github.com/gastownhall/beads) ([v1.4.2](https://github.com/gastownhall/beads/releases/tag/v1.4.2), 2 days ago) - Beads - A memory upgrade for your coding agent
-- [amebalabs/TRex](https://github.com/amebalabs/TRex) ([v2.1.0](https://github.com/amebalabs/TRex/releases/tag/v2.1.0), 3 days ago) - Copy any text on your screen, stop retyping.
-- [jdx/hk](https://github.com/jdx/hk) ([v2.18.0](https://github.com/jdx/hk/releases/tag/v2.18.0), 5 days ago) - git hooks and project lints
-- [tokenshore/grite](https://github.com/tokenshore/grite) ([v0.5.4](https://github.com/tokenshore/grite/releases/tag/v0.5.4), 5 days ago) - The issue tracker that lives in your repo. Built for AI agents, works for humans.
-- [miaskiewicz/turbo-dom](https://github.com/miaskiewicz/turbo-dom) ([v0.8.11](https://github.com/miaskiewicz/turbo-dom/releases/tag/v0.8.11), 5 days ago) - faster &#43; more accurate DOM library with native parser written in Rust (WASM fallback)
+- [jdx/mise](https://github.com/jdx/mise) ([v2026.12.16](https://github.com/jdx/mise/releases/tag/v2026.12.16), 1 day ago) - dev tools, env vars, task runner
+- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.610.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.610.0), 1 day ago) - aqua&#39;s Standard Registry
+- [gyscos/zstd-rs](https://github.com/gyscos/zstd-rs) ([v0.14.6](https://github.com/gyscos/zstd-rs/releases/tag/v0.14.6), 2 days ago) - A rust binding for the zstd compression library.
+- [jdx/pklr](https://github.com/jdx/pklr) ([v7.1.0](https://github.com/jdx/pklr/releases/tag/v7.1.0), 2 days ago) - Pure Rust pkl configuration language parser and evaluator
+- [tontinton/maki](https://github.com/tontinton/maki) ([v0.8.2](https://github.com/tontinton/maki/releases/tag/v0.8.2), 2 days ago) - An efficient AI coding agent extendable by neovim-like Lua plugins
+- [gastownhall/beads](https://github.com/gastownhall/beads) ([v1.4.2](https://github.com/gastownhall/beads/releases/tag/v1.4.2), 3 days ago) - Beads - A memory upgrade for your coding agent
+- [amebalabs/TRex](https://github.com/amebalabs/TRex) ([v2.1.0](https://github.com/amebalabs/TRex/releases/tag/v2.1.0), 4 days ago) - Copy any text on your screen, stop retyping.
+- [jdx/hk](https://github.com/jdx/hk) ([v2.18.0](https://github.com/jdx/hk/releases/tag/v2.18.0), 6 days ago) - git hooks and project lints
+- [tokenshore/grite](https://github.com/tokenshore/grite) ([v0.5.4](https://github.com/tokenshore/grite/releases/tag/v0.5.4), 6 days ago) - The issue tracker that lives in your repo. Built for AI agents, works for humans.
+- [miaskiewicz/turbo-dom](https://github.com/miaskiewicz/turbo-dom) ([v0.8.11](https://github.com/miaskiewicz/turbo-dom/releases/tag/v0.8.11), 6 days ago) - faster &#43; more accurate DOM library with native parser written in Rust (WASM fallback)
 
 #### 🔨 My recent Pull Requests
 
-- [Add scheduled messages](https://github.com/signalapp/Signal-Desktop/pull/8180) on [signalapp/Signal-Desktop](https://github.com/signalapp/Signal-Desktop) (4 days ago)
-- [feat: offline mirror bundles, verified downloads, and hardened installs](https://github.com/neul-labs/stout/pull/60) on [neul-labs/stout](https://github.com/neul-labs/stout) (4 days ago)
-- [ui(history): save commands the user runs](https://github.com/tontinton/maki/pull/1999) on [tontinton/maki](https://github.com/tontinton/maki) (5 days ago)
-- [ui: drag and click scrollbars with the mouse](https://github.com/tontinton/maki/pull/1997) on [tontinton/maki](https://github.com/tontinton/maki) (5 days ago)
-- [feat(toolbox): make the toolbar movable](https://github.com/jitsi/jitsi-meet/pull/18790) on [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) (1 week ago)
-- [Add MIT license](https://github.com/sdroege/maki-plugins/pull/2) on [sdroege/maki-plugins](https://github.com/sdroege/maki-plugins) (1 week ago)
-- [feat(security): add role import and export to the UI](https://github.com/apache/superset/pull/47568) on [apache/superset](https://github.com/apache/superset) (1 week ago)
-- [feat: remember the decryption key across browser sessions](https://github.com/Wybxc/mdbook-pagecrypt/pull/9) on [Wybxc/mdbook-pagecrypt](https://github.com/Wybxc/mdbook-pagecrypt) (1 week ago)
-- [fix: auto-decrypt protected pages across navigation](https://github.com/Wybxc/mdbook-pagecrypt/pull/8) on [Wybxc/mdbook-pagecrypt](https://github.com/Wybxc/mdbook-pagecrypt) (1 week ago)
-- [chore(mise): move wasm-pack to the github backend](https://github.com/miaskiewicz/turbo-dom/pull/666) on [miaskiewicz/turbo-dom](https://github.com/miaskiewicz/turbo-dom) (1 week ago)
+- [Add an in-app More from this domain story action](https://github.com/SimonHalvdansson/Harmonic-HN/pull/458) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
+- [Add flag and vouch actions for stories and comments](https://github.com/SimonHalvdansson/Harmonic-HN/pull/457) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
+- [Add show-dead setting for API-provided killed items](https://github.com/SimonHalvdansson/Harmonic-HN/pull/456) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
+- [Mark comment authors whose accounts are newer than two weeks](https://github.com/SimonHalvdansson/Harmonic-HN/pull/455) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
+- [Add latest replies view from HN&#39;s reverse-chronological listing](https://github.com/SimonHalvdansson/Harmonic-HN/pull/454) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
+- [Add the 100&#43; Points frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/453) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
+- [Add the newest Show HN frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/452) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
+- [Add the YC Launches frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/451) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
+- [Add the Invited frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/450) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
+- [Add the newest Ask HN frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/449) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (today)
 
 #### ⭐ Recent Stars
 
-- [ComicBit/bb-plugin-genui](https://github.com/ComicBit/bb-plugin-genui) - BB plugin: agents answer with charts, diagrams, maps, plans and forms rendered inline in the chat. (today)
-- [cyphar/paperback](https://github.com/cyphar/paperback) - Paper backup generator suitable for long-term storage. (3 days ago)
-- [ktataa/patchbay](https://github.com/ktataa/patchbay) -  (3 days ago)
-- [causalens-labs/computronium](https://github.com/causalens-labs/computronium) - Sovereign intelligence platform for swarms of digital workers. (3 days ago)
-- [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. (5 days ago)
-- [containers/gvisor-tap-vsock](https://github.com/containers/gvisor-tap-vsock) - A new network stack based on gVisor (6 days ago)
-- [boldsoftware/shoulder](https://github.com/boldsoftware/shoulder) -  (1 week ago)
-- [sigstore/gitsign](https://github.com/sigstore/gitsign) - Keyless Git signing using Sigstore (1 week ago)
-- [sirmalloc/ccstatusline](https://github.com/sirmalloc/ccstatusline) - 🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more. (1 week ago)
-- [Microck/kagi-cli](https://github.com/Microck/kagi-cli) - terminal CLI for Kagi that gives you command-line access to search, lenses, assistant, summarization, feeds, and paid API commands. (1 week ago)
+- [davidparkercodes/belay](https://github.com/davidparkercodes/belay) - Local version control for AI agentic coding: captures every file change with AI session attribution (today)
+- [ziggy42/vetro](https://github.com/ziggy42/vetro) - Run Linux VMs on macOS, as simple as possible. (1 day ago)
+- [gabrielecirulli/hn-special](https://github.com/gabrielecirulli/hn-special) - A modern theme for Hacker News, with some added niceties. (1 day ago)
+- [chad/iroh-drop](https://github.com/chad/iroh-drop) - Decentralized AirDrop: hand files to people with one string. Gossip announces, blobs transfers, everyone re-serves. CLI &#43; daemon &#43; native macOS app, built on iroh. (1 day ago)
+- [ComicBit/bb-plugin-genui](https://github.com/ComicBit/bb-plugin-genui) - BB plugin: agents answer with charts, diagrams, maps, plans and forms rendered inline in the chat. (1 day ago)
+- [cyphar/paperback](https://github.com/cyphar/paperback) - Paper backup generator suitable for long-term storage. (4 days ago)
+- [ktataa/patchbay](https://github.com/ktataa/patchbay) -  (4 days ago)
+- [causalens-labs/computronium](https://github.com/causalens-labs/computronium) - Sovereign intelligence platform for swarms of digital workers. (4 days ago)
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. (6 days ago)
+- [containers/gvisor-tap-vsock](https://github.com/containers/gvisor-tap-vsock) - A new network stack based on gVisor (1 week ago)
 
 #### 📫 How to reach me
 
