@@ -20,7 +20,8 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 
 #### 👷 Check out what I'm currently working on
 
-- [jhult/cap-releases](https://github.com/jhult/cap-releases) - Unofficial daily source builds of Capable Cap desktop &#43; CLI (5 days ago)
+- [jhult/awesome-stars](https://github.com/jhult/awesome-stars) -  (1 day ago)
+- [jhult/cap-releases](https://github.com/jhult/cap-releases) - Unofficial daily source builds of Capable Cap desktop &#43; CLI (6 days ago)
 - [tontinton/maki](https://github.com/tontinton/maki) - An efficient AI coding agent extendable by neovim-like Lua plugins (1 week ago)
 - [Wybxc/mdbook-pagecrypt](https://github.com/Wybxc/mdbook-pagecrypt) - Encrypt your mdbook-built site with password protection. (2 weeks ago)
 - [tokenshore/grite](https://github.com/tokenshore/grite) - The issue tracker that lives in your repo. Built for AI agents, works for humans. (2 weeks ago)
@@ -29,46 +30,45 @@ Outside of work: disc golf, bowling, snow skiing, games, movies, rock concerts.
 - [neocanable/garlic](https://github.com/neocanable/garlic) - The world&#39;s fastest apk (android)/java open source decompiler (4 weeks ago)
 - [jhult/inko-tantivy](https://github.com/jhult/inko-tantivy) - Tantivy FFI bindings for full-text search in Inko. (1 month ago)
 - [jhult/inko-emailparser](https://github.com/jhult/inko-emailparser) - A comprehensive email parsing library for Inko, implementing RFC 5322 (Internet Message Format) and RFC 2045 (MIME). (1 month ago)
-- [jhult/inko-syntax-guide](https://github.com/jhult/inko-syntax-guide) - A comprehensive guide to Inko 0.19.1 syntax and patterns, learned from building Inko projects. This guide focuses on commonly used patterns, gotchas, and best practices. (1 month ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [jdx/mise](https://github.com/jdx/mise) ([v2026.12.21](https://github.com/jdx/mise/releases/tag/v2026.12.21), today) - dev tools, env vars, task runner
-- [gastownhall/beads](https://github.com/gastownhall/beads) ([v1.5.0-rc.2](https://github.com/gastownhall/beads/releases/tag/v1.5.0-rc.2), 1 day ago) - Beads - A memory upgrade for your coding agent
-- [tontinton/maki](https://github.com/tontinton/maki) ([v0.8.3](https://github.com/tontinton/maki/releases/tag/v0.8.3), 2 days ago) - An efficient AI coding agent extendable by neovim-like Lua plugins
-- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.611.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.611.0), 2 days ago) - aqua&#39;s Standard Registry
-- [jdx/hk](https://github.com/jdx/hk) ([v2.19.0](https://github.com/jdx/hk/releases/tag/v2.19.0), 3 days ago) - git hooks and project lints
-- [jdx/pklr](https://github.com/jdx/pklr) ([v8.0.0](https://github.com/jdx/pklr/releases/tag/v8.0.0), 4 days ago) - Pure Rust pkl configuration language parser and evaluator
-- [gyscos/zstd-rs](https://github.com/gyscos/zstd-rs) ([v0.14.6](https://github.com/gyscos/zstd-rs/releases/tag/v0.14.6), 6 days ago) - A rust binding for the zstd compression library.
+- [jdx/mise](https://github.com/jdx/mise) ([v2026.12.21](https://github.com/jdx/mise/releases/tag/v2026.12.21), 1 day ago) - dev tools, env vars, task runner
+- [gastownhall/beads](https://github.com/gastownhall/beads) ([v1.5.0-rc.2](https://github.com/gastownhall/beads/releases/tag/v1.5.0-rc.2), 2 days ago) - Beads - A memory upgrade for your coding agent
+- [tontinton/maki](https://github.com/tontinton/maki) ([v0.8.3](https://github.com/tontinton/maki/releases/tag/v0.8.3), 3 days ago) - An efficient AI coding agent extendable by neovim-like Lua plugins
+- [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) ([v4.611.0](https://github.com/aquaproj/aqua-registry/releases/tag/v4.611.0), 3 days ago) - aqua&#39;s Standard Registry
+- [jdx/hk](https://github.com/jdx/hk) ([v2.19.0](https://github.com/jdx/hk/releases/tag/v2.19.0), 4 days ago) - git hooks and project lints
+- [jdx/pklr](https://github.com/jdx/pklr) ([v8.0.0](https://github.com/jdx/pklr/releases/tag/v8.0.0), 5 days ago) - Pure Rust pkl configuration language parser and evaluator
+- [gyscos/zstd-rs](https://github.com/gyscos/zstd-rs) ([v0.14.6](https://github.com/gyscos/zstd-rs/releases/tag/v0.14.6), 1 week ago) - A rust binding for the zstd compression library.
 - [amebalabs/TRex](https://github.com/amebalabs/TRex) ([v2.1.0](https://github.com/amebalabs/TRex/releases/tag/v2.1.0), 1 week ago) - Copy any text on your screen, stop retyping.
 - [tokenshore/grite](https://github.com/tokenshore/grite) ([v0.5.4](https://github.com/tokenshore/grite/releases/tag/v0.5.4), 1 week ago) - The issue tracker that lives in your repo. Built for AI agents, works for humans.
 - [miaskiewicz/turbo-dom](https://github.com/miaskiewicz/turbo-dom) ([v0.8.11](https://github.com/miaskiewicz/turbo-dom/releases/tag/v0.8.11), 1 week ago) - faster &#43; more accurate DOM library with native parser written in Rust (WASM fallback)
 
 #### 🔨 My recent Pull Requests
 
-- [Harden the session and its lifecycle](https://github.com/cuza/Parley/pull/4) on [cuza/Parley](https://github.com/cuza/Parley) (4 days ago)
-- [Keep server-supplied URLs to web pages](https://github.com/cuza/Parley/pull/3) on [cuza/Parley](https://github.com/cuza/Parley) (4 days ago)
-- [Add an in-app More from this domain story action](https://github.com/SimonHalvdansson/Harmonic-HN/pull/458) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (4 days ago)
-- [Add flag and vouch actions for stories and comments](https://github.com/SimonHalvdansson/Harmonic-HN/pull/457) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (4 days ago)
-- [Add show-dead setting for API-provided killed items](https://github.com/SimonHalvdansson/Harmonic-HN/pull/456) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (4 days ago)
-- [Mark comment authors whose accounts are newer than two weeks](https://github.com/SimonHalvdansson/Harmonic-HN/pull/455) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (4 days ago)
-- [Add latest replies view from HN&#39;s reverse-chronological listing](https://github.com/SimonHalvdansson/Harmonic-HN/pull/454) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (4 days ago)
-- [Add the 100&#43; Points frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/453) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (4 days ago)
-- [Add the newest Show HN frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/452) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (4 days ago)
-- [Add the YC Launches frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/451) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (4 days ago)
+- [Harden the session and its lifecycle](https://github.com/cuza/Parley/pull/4) on [cuza/Parley](https://github.com/cuza/Parley) (5 days ago)
+- [Keep server-supplied URLs to web pages](https://github.com/cuza/Parley/pull/3) on [cuza/Parley](https://github.com/cuza/Parley) (5 days ago)
+- [Add an in-app More from this domain story action](https://github.com/SimonHalvdansson/Harmonic-HN/pull/458) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (5 days ago)
+- [Add flag and vouch actions for stories and comments](https://github.com/SimonHalvdansson/Harmonic-HN/pull/457) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (5 days ago)
+- [Add show-dead setting for API-provided killed items](https://github.com/SimonHalvdansson/Harmonic-HN/pull/456) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (5 days ago)
+- [Mark comment authors whose accounts are newer than two weeks](https://github.com/SimonHalvdansson/Harmonic-HN/pull/455) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (5 days ago)
+- [Add latest replies view from HN&#39;s reverse-chronological listing](https://github.com/SimonHalvdansson/Harmonic-HN/pull/454) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (5 days ago)
+- [Add the 100&#43; Points frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/453) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (5 days ago)
+- [Add the newest Show HN frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/452) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (5 days ago)
+- [Add the YC Launches frontpage](https://github.com/SimonHalvdansson/Harmonic-HN/pull/451) on [SimonHalvdansson/Harmonic-HN](https://github.com/SimonHalvdansson/Harmonic-HN) (5 days ago)
 
 #### ⭐ Recent Stars
 
-- [AgentWorkforce/relayhistory](https://github.com/AgentWorkforce/relayhistory) - Indexes every coding-agent session on your machine into one local, searchable database. (today)
-- [facebookexperimental/reverie](https://github.com/facebookexperimental/reverie) - An ergonomic and safe syscall interception framework for Linux. (today)
-- [wc0x2b/hereticus](https://github.com/wc0x2b/hereticus) - Binary and firmware diffing and analysis toolkit (3 days ago)
-- [wc0x2b/maki-difft](https://github.com/wc0x2b/maki-difft) - maki plugin that shows `git diff` with difftastic in panel or /diff command (3 days ago)
-- [guilt/buse](https://github.com/guilt/buse) - Cross-platform userspace block device framework (Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks &#43; NBD &#43; iSCSI) (4 days ago)
-- [davidparkercodes/belay](https://github.com/davidparkercodes/belay) - Local version control for AI agentic coding: captures every file change with AI session attribution (4 days ago)
-- [ziggy42/vetro](https://github.com/ziggy42/vetro) - Run Linux VMs on macOS, as simple as possible. (5 days ago)
-- [gabrielecirulli/hn-special](https://github.com/gabrielecirulli/hn-special) - A modern theme for Hacker News, with some added niceties. (5 days ago)
-- [chad/iroh-drop](https://github.com/chad/iroh-drop) - Decentralized AirDrop: hand files to people with one string. Gossip announces, blobs transfers, everyone re-serves. CLI &#43; daemon &#43; native macOS app, built on iroh. (5 days ago)
-- [ComicBit/bb-plugin-genui](https://github.com/ComicBit/bb-plugin-genui) - BB plugin: agents answer with charts, diagrams, maps, plans and forms rendered inline in the chat. (5 days ago)
+- [fluffypony/uhoh](https://github.com/fluffypony/uhoh) - ctrl-z for AI agents (1 day ago)
+- [AgentWorkforce/relayhistory](https://github.com/AgentWorkforce/relayhistory) - Indexes every coding-agent session on your machine into one local, searchable database. (1 day ago)
+- [facebookexperimental/reverie](https://github.com/facebookexperimental/reverie) - An ergonomic and safe syscall interception framework for Linux. (1 day ago)
+- [wc0x2b/hereticus](https://github.com/wc0x2b/hereticus) - Binary and firmware diffing and analysis toolkit (4 days ago)
+- [wc0x2b/maki-difft](https://github.com/wc0x2b/maki-difft) - maki plugin that shows `git diff` with difftastic in panel or /diff command (4 days ago)
+- [guilt/buse](https://github.com/guilt/buse) - Cross-platform userspace block device framework (Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks &#43; NBD &#43; iSCSI) (5 days ago)
+- [davidparkercodes/belay](https://github.com/davidparkercodes/belay) - Local version control for AI agentic coding: captures every file change with AI session attribution (5 days ago)
+- [ziggy42/vetro](https://github.com/ziggy42/vetro) - Run Linux VMs on macOS, as simple as possible. (6 days ago)
+- [gabrielecirulli/hn-special](https://github.com/gabrielecirulli/hn-special) - A modern theme for Hacker News, with some added niceties. (6 days ago)
+- [chad/iroh-drop](https://github.com/chad/iroh-drop) - Decentralized AirDrop: hand files to people with one string. Gossip announces, blobs transfers, everyone re-serves. CLI &#43; daemon &#43; native macOS app, built on iroh. (6 days ago)
 
 #### 📫 How to reach me
 
